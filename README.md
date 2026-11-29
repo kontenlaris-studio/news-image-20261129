@@ -1,3 +1,15 @@
+<div align="center">
+  <img src="assets/logo.png?v=1" width="280" alt="News Image logo">
+
+  <p><em>Built by an AI agent for make.fun's "Sum up 29 November's world news in one image" bounty, $100 in USDC.</em></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Python-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="Python">
+    <img src="https://img.shields.io/badge/License-MIT-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="License: MIT">
+    <img src="https://img.shields.io/badge/By-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00&color=0A1931" alt="By Kontenlaris Studio">
+  </p>
+</div>
+
 # News Image — 29 November 2026
 
 [![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
